@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#8B5CF6</color>
+    <color name="primary_dark">#14121C</color>
+    <color name="primary_soft">#2C2442</color>
+    <color name="bg">#121018</color>
+    <color name="surface">#1D1A26</color>
+    <color name="text">#F1EFF8</color>
+    <color name="text_muted">#A7A3B8</color>
+    <color name="stroke">#322E40</color>
+    <color name="success">#4ADE80</color>
+    <color name="success_soft">#173426</color>
+</resources>

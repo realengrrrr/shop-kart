@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="28dp">
+<ImageView android:layout_width="110dp" android:layout_height="110dp" android:src="@drawable/ic_check" android:importantForAccessibility="no"  />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Title" android:text="@string/order_success" android:textSize="26sp" android:paddingTop="20dp" />
+<TextView android:id="@+id/info" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:gravity="center" android:paddingTop="8dp" android:paddingBottom="32dp" />
+<Button android:id="@+id/btnTrack" style="@style/ButtonPrimary" android:text="@string/track_order"  />
+<Button android:id="@+id/btnContinue" style="@style/ButtonOutline" android:text="@string/continue_shopping" android:layout_marginTop="10dp" />
+</LinearLayout>

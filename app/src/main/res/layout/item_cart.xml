@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:padding="12dp" android:layout_marginTop="8dp">
+<ImageView android:id="@+id/image" android:layout_width="80dp" android:layout_height="80dp" android:importantForAccessibility="no"  />
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+<TextView android:id="@+id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Body" android:textStyle="bold" />
+<TextView android:id="@+id/spec" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:textSize="12sp" />
+<TextView android:id="@+id/price" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Title" android:textSize="15sp" />
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_soft" android:gravity="center_vertical" android:layout_marginTop="6dp">
+<TextView android:id="@+id/minus" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Title" android:text="−" android:gravity="center" android:minWidth="44dp" android:minHeight="40dp" android:clickable="true" android:focusable="true" />
+<TextView android:id="@+id/qty" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Title" android:minWidth="28dp" android:gravity="center" />
+<TextView android:id="@+id/plus" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Title" android:text="+" android:gravity="center" android:minWidth="44dp" android:minHeight="40dp" android:clickable="true" android:focusable="true" />
+</LinearLayout>
+</LinearLayout>
+<ImageView android:id="@+id/remove" android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_trash" android:importantForAccessibility="no" android:padding="10dp" />
+</LinearLayout>

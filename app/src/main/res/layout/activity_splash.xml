@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:background="@drawable/bg_splash">
+<ImageView android:id="@+id/logo" android:layout_width="110dp" android:layout_height="110dp" android:src="@drawable/ic_logo" android:importantForAccessibility="no"  />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_name" android:textSize="36sp" android:textStyle="bold" android:textColor="#5B16D0" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tagline" android:gravity="center" android:textSize="15sp" android:textColor="#14121F" android:layout_marginTop="8dp" />
+<ProgressBar android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="48dp" />
+</LinearLayout>

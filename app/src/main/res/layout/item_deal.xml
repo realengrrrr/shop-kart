@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="164dp" android:layout_height="wrap_content" android:layout_marginEnd="10dp" android:layout_marginTop="6dp" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="12dp" android:clickable="true" android:focusable="true">
+<ImageView android:id="@+id/image" android:layout_width="100dp" android:layout_height="100dp" android:importantForAccessibility="no" android:layout_gravity="center_horizontal" />
+<TextView android:id="@+id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Body" android:maxLines="1" android:ellipsize="end" android:textStyle="bold" android:paddingTop="8dp" />
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical">
+<TextView android:id="@+id/price" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Title" android:textSize="15sp" />
+<TextView android:id="@+id/mrp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:textSize="12sp" android:paddingStart="6dp" />
+</LinearLayout>
+<TextView android:id="@+id/off" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:textSize="11sp" android:textStyle="bold" android:textColor="@color/success" android:background="@drawable/bg_badge" android:paddingStart="6dp" android:paddingEnd="6dp" />
+</LinearLayout>

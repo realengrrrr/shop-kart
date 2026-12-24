@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingStart="16dp" android:paddingEnd="8dp" android:paddingTop="8dp">
+<TextView android:id="@+id/greeting" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/Title" />
+<ImageView android:id="@+id/btnBell" android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_bell" android:padding="10dp" android:contentDescription="@string/notifications" android:importantForAccessibility="yes" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:background="@drawable/bg_card" android:gravity="center_vertical">
+<ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_search" android:importantForAccessibility="no" android:padding="10dp" />
+<EditText android:id="@+id/search" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@null" android:hint="@string/search_hint" android:inputType="text" android:imeOptions="actionSearch" android:textSize="14sp" android:textColor="@color/text" />
+<ImageView android:id="@+id/btnMic" android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_mic" android:importantForAccessibility="no" android:padding="11dp" />
+</LinearLayout>
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" >
+<LinearLayout android:id="@+id/banner" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_banner" android:gravity="center_vertical" android:padding="18dp" android:clickable="true" android:focusable="true">
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mega_sale" android:textSize="28sp" android:textStyle="bold" android:textColor="@color/white" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/up_to" android:textStyle="bold" android:textColor="#14121F" android:background="@color/accent" android:padding="6dp" android:layout_marginTop="6dp" />
+</LinearLayout>
+<ImageView android:layout_width="110dp" android:layout_height="110dp" android:src="@drawable/art_headphone" android:importantForAccessibility="no"  />
+</LinearLayout>
+<HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none" android:layout_marginTop="14dp">
+<LinearLayout android:id="@+id/chips" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</HorizontalScrollView>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:gravity="center_vertical">
+<TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/Title" android:text="@string/deals" />
+<TextView android:id="@+id/btnViewAll" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Body" android:text="@string/view_all" android:textColor="@color/primary" android:padding="8dp" android:clickable="true" android:focusable="true" />
+</LinearLayout>
+<HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+<LinearLayout android:id="@+id/deals" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</HorizontalScrollView>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Title" android:text="@string/recommended" android:layout_marginTop="18dp" />
+<LinearLayout android:id="@+id/recommended" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"  />
+</LinearLayout>
+</ScrollView>
+</LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<FrameLayout android:id="@+id/container" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+<View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/stroke" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="62dp" android:background="@color/surface">
+<LinearLayout android:id="@+id/nav0" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+<ImageView android:id="@+id/navIcon0" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_home" android:importantForAccessibility="no"  />
+<TextView android:id="@+id/navText0" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:text="@string/home" android:textSize="11sp" />
+</LinearLayout>
+<LinearLayout android:id="@+id/nav1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+<ImageView android:id="@+id/navIcon1" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_grid" android:importantForAccessibility="no"  />
+<TextView android:id="@+id/navText1" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:text="@string/categories" android:textSize="11sp" />
+</LinearLayout>
+<LinearLayout android:id="@+id/nav2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+<ImageView android:id="@+id/navIcon2" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_cart" android:importantForAccessibility="no"  />
+<TextView android:id="@+id/navText2" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:text="@string/cart" android:textSize="11sp" />
+</LinearLayout>
+<LinearLayout android:id="@+id/nav3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+<ImageView android:id="@+id/navIcon3" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_orders" android:importantForAccessibility="no"  />
+<TextView android:id="@+id/navText3" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:text="@string/orders" android:textSize="11sp" />
+</LinearLayout>
+<LinearLayout android:id="@+id/nav4" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+<ImageView android:id="@+id/navIcon4" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_person" android:importantForAccessibility="no"  />
+<TextView android:id="@+id/navText4" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:text="@string/profile" android:textSize="11sp" />
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>

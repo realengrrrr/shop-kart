@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card" android:padding="12dp" android:layout_marginTop="8dp" android:descendantFocusability="blocksDescendants">
+<ImageView android:id="@+id/image" android:layout_width="92dp" android:layout_height="92dp" android:importantForAccessibility="no"  />
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+<TextView android:id="@+id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Body" android:textStyle="bold" />
+<TextView android:id="@+id/spec" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:textSize="12sp" />
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical">
+<TextView android:id="@+id/price" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Title" android:textSize="15sp" />
+<TextView android:id="@+id/mrp" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:textSize="12sp" android:paddingStart="6dp" />
+</LinearLayout>
+<TextView android:id="@+id/off" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:textSize="11sp" android:textStyle="bold" android:textColor="@color/success" android:background="@drawable/bg_badge" android:paddingStart="6dp" android:paddingEnd="6dp" />
+<TextView android:id="@+id/rating" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Muted" android:textSize="12sp" android:paddingTop="3dp" />
+</LinearLayout>
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="end">
+<ImageView android:id="@+id/heart" android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_heart" android:padding="10dp" android:contentDescription="@string/wishlist" android:importantForAccessibility="yes" />
+<ImageView android:id="@+id/addCart" android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_cart" android:padding="10dp" android:background="@drawable/bg_soft" android:contentDescription="@string/add_to_cart" android:importantForAccessibility="yes" />
+</LinearLayout>
+</LinearLayout>
